@@ -91,4 +91,4 @@ Field completeness does not necessarily establish data accuracy.
 This repository includes a Power BI dashboard
 ## Power BI Dashboard
 
-[![Michigan Primary Care Shortage Dashboard](https://raw.githubusercontent.com/NKershaw23/michigan-primary-care-shortage-analysis/main/Michigan_Healthcare_Shortage_Dashboard.png)](https://github.com/NKershaw23/michigan-primary-care-shortage-analysis/blob/main/MIchigan_Healthcare_Shortage_Dashboard.png)
+MIchigan_Healthcare_Shortage_Dashboard.png
